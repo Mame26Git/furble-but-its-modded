@@ -7,7 +7,7 @@
         ]
     },
     { 
-        "file": "pony.dlc.dlc", 
+        "file": "pony.dlc", 
         "title": "ponytests",
         "buttons": [
             { "title": "Hacked 1", "action": [75,0,3,4] },
